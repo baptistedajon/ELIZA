@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		04132B0D2FCD750800404E65 /* ElizaEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04132B0C2FCD750800404E65 /* ElizaEngine.swift */; };
+		04132B0F2FCD752A00404E65 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04132B0E2FCD752A00404E65 /* ChatView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		04132AF02FCD714A00404E65 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +32,8 @@
 		04132AE22FCD714800404E65 /* Eliza.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Eliza.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		04132AEF2FCD714A00404E65 /* ElizaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ElizaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		04132AF92FCD714A00404E65 /* ElizaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ElizaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		04132B0C2FCD750800404E65 /* ElizaEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElizaEngine.swift; sourceTree = "<group>"; };
+		04132B0E2FCD752A00404E65 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +86,8 @@
 				04132AF22FCD714A00404E65 /* ElizaTests */,
 				04132AFC2FCD714A00404E65 /* ElizaUITests */,
 				04132AE32FCD714800404E65 /* Products */,
+				04132B0C2FCD750800404E65 /* ElizaEngine.swift */,
+				04132B0E2FCD752A00404E65 /* ChatView.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -236,6 +245,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				04132B0F2FCD752A00404E65 /* ChatView.swift in Sources */,
+				04132B0D2FCD750800404E65 /* ElizaEngine.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
